@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "package_name": "rocks.aston.doudoutv",
-  "version_code": 49,
-  "version_name": "0.1.48",
+  "version_code": 50,
+  "version_name": "0.1.49",
   "min_sdk": 23,
-  "size": 25069865,
-  "sha256": "b65821d4e7a9976831f13a1e222592ec7773232b964579c7d3449257dde55186",
-  "download_url": "https://github.com/aston314/doudou-tv-releases/releases/download/v0.1.48/doudou-tv-0.1.48.apk",
-  "release_notes": "修复 Android TV 侧栏显示模式的持久化：使用应用私有文件与系统偏好双重保存，并避免 Android 偏好桥不可用时误把浏览器临时存储当成已保存。",
-  "published_at": "2026-12-12T03:47:57.589527+00:00"
+  "size": 25071650,
+  "sha256": "32b04f33fb81008017d8ac7097537d2cc4e016ac7f8e6ef6fc72bb2accbd0c3a",
+  "download_url": "https://github.com/aston314/doudou-tv-releases/releases/download/v0.1.49/doudou-tv-0.1.49.apk",
+  "release_notes": "统一应用图标与侧栏左上角的品牌标识。启动页使用固定“豆”字和外圈动态环，显示启动状态与版本号，并在核心服务就绪后停止动画。播放时清屏会自动进入全屏。",
+  "published_at": "2026-12-12T05:12:58.862727+00:00"
 }
