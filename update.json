@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "package_name": "rocks.aston.doudoutv",
-  "version_code": 51,
-  "version_name": "0.1.50",
+  "version_code": 52,
+  "version_name": "0.1.51",
   "min_sdk": 23,
-  "size": 25103030,
-  "sha256": "267118c412ae2640eeaaaab0cf3cf969397358a455f12e6bf8ecca265195cdab",
-  "download_url": "https://github.com/aston314/doudou-tv-releases/releases/download/v0.1.50/doudou-tv-0.1.50.apk",
-  "release_notes": "启动页中心图标改为圆形底，与外侧动态圆环保持一致；电视桌面应用图标不变。\n\n直播进入时优先选择可快速启动的 H.264 视频流，减少等待时间。",
-  "published_at": "2026-12-12T07:09:09.492231+00:00"
+  "size": 25116509,
+  "sha256": "1a858a6af7ba66b42c13b073c1da6850e6b1fcba99f62711ed88a0b4d5efb12f",
+  "download_url": "https://github.com/aston314/doudou-tv-releases/releases/download/v0.1.51/doudou-tv-0.1.51.apk",
+  "release_notes": "直播切换前台并行确认房间状态与 H.264 线路，减少线路解析等待；首帧后会在后台预解析下一间直播，进入时仍会重新确认房间状态。若 FLV 没有及时出首帧或解码失败，会回退到 HLS。\n\n本次预解析仅保存短时线路信息，不预下载视频，也不创建第二个解码器。",
+  "published_at": "2026-12-12T08:52:12.537469+00:00"
 }
