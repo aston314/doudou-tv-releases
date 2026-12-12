@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "package_name": "rocks.aston.doudoutv",
-  "version_code": 46,
-  "version_name": "0.1.45",
+  "version_code": 47,
+  "version_name": "0.1.46",
   "min_sdk": 23,
-  "size": 25053739,
-  "sha256": "10206a0ba37e25e9e8b2554e5d393a07344f279ff24890441be3013e73ff395c",
-  "download_url": "https://github.com/aston314/doudou-tv-releases/releases/download/v0.1.45/doudou-tv-0.1.45.apk",
-  "release_notes": "播放控制栏在弹幕按钮后新增“播放诊断”入口，遇到无声、黑屏或播放异常时，可直接查看设备与音视频信息。\n\n- 诊断面板显示盒子型号、Android 版本、屏幕尺寸、已连接的 HDMI/SPDIF 等输出设备、系统音量和静音状态。\n- 显示播放器输出策略、播放器音量、音轨选择、音视频格式与解码器、首帧和错误信息；无法取得的数据明确标注。\n- 支持遥控器上下滚动、刷新与关闭；刷新保留阅读位置，关闭恢复原焦点。打开诊断不暂停视频、不调整音量。\n- 设置页复用同一份诊断内容；切换视频和离开播放页会收起诊断。\n\n最低 Android 6。沿用正式包名与签名，可覆盖旧正式版并保留账号和本地记录。设备连接列表不等同于实际音频输出路线；实体盒子的音频表现仍需结合诊断实测。",
-  "published_at": "2026-10-13T11:59:29.022546+00:00"
+  "size": 25064434,
+  "sha256": "e78aac2144b252e246777641d553d239274cbcbae6dd496860455e6008700ec0",
+  "download_url": "https://github.com/aston314/doudou-tv-releases/releases/download/v0.1.46/doudou-tv-0.1.46.apk",
+  "release_notes": "修复部分 Android TV 设备中，互动凭据导入弹窗的配对码和二维码不显示的问题。\n\n- 使用 Android 系统提供的局域网地址生成导入页，兼容限制网卡枚举的设备。\n- 配对码与二维码使用同一导入会话；无法连接局域网或生成失败时提供明确提示与重试入口。\n\n最低 Android 6。沿用正式包名与签名，可覆盖旧正式版并保留账号和本地记录。",
+  "published_at": "2026-12-12T02:20:38.210415+00:00"
 }
