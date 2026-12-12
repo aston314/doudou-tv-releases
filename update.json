@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "package_name": "rocks.aston.doudoutv",
-  "version_code": 50,
-  "version_name": "0.1.49",
+  "version_code": 51,
+  "version_name": "0.1.50",
   "min_sdk": 23,
-  "size": 25071650,
-  "sha256": "32b04f33fb81008017d8ac7097537d2cc4e016ac7f8e6ef6fc72bb2accbd0c3a",
-  "download_url": "https://github.com/aston314/doudou-tv-releases/releases/download/v0.1.49/doudou-tv-0.1.49.apk",
-  "release_notes": "统一应用图标与侧栏左上角的品牌标识。启动页使用固定“豆”字和外圈动态环，显示启动状态与版本号，并在核心服务就绪后停止动画。播放时清屏会自动进入全屏。",
-  "published_at": "2026-12-12T05:12:58.862727+00:00"
+  "size": 25103030,
+  "sha256": "267118c412ae2640eeaaaab0cf3cf969397358a455f12e6bf8ecca265195cdab",
+  "download_url": "https://github.com/aston314/doudou-tv-releases/releases/download/v0.1.50/doudou-tv-0.1.50.apk",
+  "release_notes": "启动页中心图标改为圆形底，与外侧动态圆环保持一致；电视桌面应用图标不变。\n\n直播进入时优先选择可快速启动的 H.264 视频流，减少等待时间。",
+  "published_at": "2026-12-12T07:09:09.492231+00:00"
 }
