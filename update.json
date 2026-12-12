@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "package_name": "rocks.aston.doudoutv",
-  "version_code": 47,
-  "version_name": "0.1.46",
+  "version_code": 48,
+  "version_name": "0.1.47",
   "min_sdk": 23,
-  "size": 25064434,
-  "sha256": "e78aac2144b252e246777641d553d239274cbcbae6dd496860455e6008700ec0",
-  "download_url": "https://github.com/aston314/doudou-tv-releases/releases/download/v0.1.46/doudou-tv-0.1.46.apk",
-  "release_notes": "修复部分 Android TV 设备中，互动凭据导入弹窗的配对码和二维码不显示的问题。\n\n- 使用 Android 系统提供的局域网地址生成导入页，兼容限制网卡枚举的设备。\n- 配对码与二维码使用同一导入会话；无法连接局域网或生成失败时提供明确提示与重试入口。\n\n最低 Android 6。沿用正式包名与签名，可覆盖旧正式版并保留账号和本地记录。",
-  "published_at": "2026-12-12T02:20:38.210415+00:00"
+  "size": 25069776,
+  "sha256": "6cd74bc460835719249f346cdd51a133b6962691b04390ddce2fa7ca526dcd5a",
+  "download_url": "https://github.com/aston314/doudou-tv-releases/releases/download/v0.1.47/doudou-tv-0.1.47.apk",
+  "release_notes": "新增左侧导航显示模式设置，默认仅显示图标，也可切换为图标和文字。\n\n- 可在“设置 → 侧边栏显示”中切换，选择后立即生效并记住偏好。\n- Android 使用系统偏好存储，应用重启或服务端口变化后仍保持选择。\n- 遥控器方向键可在选项间移动，确认后焦点保持在当前选项。\n\n最低 Android 6。沿用正式包名与签名，可覆盖旧正式版并保留账号和本地记录。",
+  "published_at": "2026-12-12T03:17:23.910190+00:00"
 }
