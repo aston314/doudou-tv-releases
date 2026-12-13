@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "package_name": "rocks.aston.doudoutv",
-  "version_code": 53,
-  "version_name": "0.1.52",
+  "version_code": 54,
+  "version_name": "0.1.53",
   "min_sdk": 23,
-  "size": 25116452,
-  "sha256": "0daae38d69c1fc9a1b3fcd8c22c66d56e7c2f1fa07c66e6b4a01c8969af127a6",
-  "download_url": "https://github.com/aston314/doudou-tv-releases/releases/download/v0.1.52/doudou-tv-0.1.52.apk",
-  "release_notes": "优化主页面标题栏的位置与内容区间距，让不同屏幕尺寸下的页面留白更均衡。",
-  "published_at": "2026-12-12T09:39:18.255467+00:00"
+  "size": 25116038,
+  "sha256": "d629838d37fe590287591d20381db67dac9462572d6fbbd4f101c4e78dbb7205",
+  "download_url": "https://github.com/aston314/doudou-tv-releases/releases/download/v0.1.53/doudou-tv-0.1.53.apk",
+  "release_notes": "缩短直播间加载等待时间。\n\n当房间状态接口已经返回可播放的 H.264 HLS 地址时，播放器会立即开始播放，不再等待可选的 FLV 地址；只有没有可用 HLS 时才等待 FLV 兜底。",
+  "published_at": "2026-12-13T13:05:45.860091+00:00"
 }
