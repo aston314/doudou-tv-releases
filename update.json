@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "package_name": "rocks.aston.doudoutv",
-  "version_code": 54,
-  "version_name": "0.1.53",
+  "version_code": 55,
+  "version_name": "0.1.54",
   "min_sdk": 23,
-  "size": 25116038,
-  "sha256": "d629838d37fe590287591d20381db67dac9462572d6fbbd4f101c4e78dbb7205",
-  "download_url": "https://github.com/aston314/doudou-tv-releases/releases/download/v0.1.53/doudou-tv-0.1.53.apk",
-  "release_notes": "缩短直播间加载等待时间。\n\n当房间状态接口已经返回可播放的 H.264 HLS 地址时，播放器会立即开始播放，不再等待可选的 FLV 地址；只有没有可用 HLS 时才等待 FLV 兜底。",
-  "published_at": "2026-12-13T13:05:45.860091+00:00"
+  "size": 23867130,
+  "sha256": "ebd9e402d64aee8d12e938ed68a11cf4ec1e5368539230df8675743f8a2362c7",
+  "download_url": "https://github.com/aston314/doudou-tv-releases/releases/download/v0.1.54/doudou-tv-0.1.54.apk",
+  "release_notes": "推荐视频列表会在播放接近当前列表末尾时后台补充下一页，减少连续观看时重新加载和中断。\n\n- 新数据静默追加，不遮挡当前播放画面。\n- 到达已加载末条时，如果下一页正在请求，会等待请求完成后继续播放。\n- 保留游标过期恢复、重试和视频地址预加载逻辑。\n\n打赏页的微信、支付宝二维码已替换为明明音乐对应的收款二维码，页面交互和完整显示逻辑保持不变。\n\n最低 Android 6。沿用正式包名与签名，可覆盖旧正式版并保留账号和本地记录。",
+  "published_at": "2026-12-14T09:54:13.337607+00:00"
 }
