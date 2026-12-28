@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "package_name": "rocks.aston.doudoutv",
-  "version_code": 55,
-  "version_name": "0.1.54",
+  "version_code": 56,
+  "version_name": "0.1.55",
   "min_sdk": 23,
-  "size": 23867130,
-  "sha256": "ebd9e402d64aee8d12e938ed68a11cf4ec1e5368539230df8675743f8a2362c7",
-  "download_url": "https://github.com/aston314/doudou-tv-releases/releases/download/v0.1.54/doudou-tv-0.1.54.apk",
-  "release_notes": "推荐视频列表会在播放接近当前列表末尾时后台补充下一页，减少连续观看时重新加载和中断。\n\n- 新数据静默追加，不遮挡当前播放画面。\n- 到达已加载末条时，如果下一页正在请求，会等待请求完成后继续播放。\n- 保留游标过期恢复、重试和视频地址预加载逻辑。\n\n打赏页的微信、支付宝二维码已替换为明明音乐对应的收款二维码，页面交互和完整显示逻辑保持不变。\n\n最低 Android 6。沿用正式包名与签名，可覆盖旧正式版并保留账号和本地记录。",
-  "published_at": "2026-12-14T09:54:13.337607+00:00"
+  "size": 23879062,
+  "sha256": "1f03bdd45442214caa446fe45f6e76ddaf1436daeb50b6a907b599fe1f9a4de0",
+  "download_url": "https://github.com/aston314/doudou-tv-releases/releases/download/v0.1.55/doudou-tv-0.1.55.apk",
+  "release_notes": "本次版本集中优化 TV 界面布局和遥控器交互。\n\n- 图标侧栏缩窄 25%，Logo、图标适度缩小，保留纵向操作区域。\n- 关注、精选、直播的标题与分类同行，列表独立滚动；连接状态仅在推荐页展示，设置中的连接检查保留。\n- 搜索标题、输入框与搜索/扫码按钮同行，建议和登录提示更紧凑；未登录直播关注提示压缩为单行。\n- 我的栏目账户信息与标题同行，片库按视口显示四至六列，卡片短标题不留空行，长标题最多两行。\n- 设置改为左侧分类、右侧独立滚动，进入自动聚焦所选分类，保留连接、更新及播放诊断。\n- 统一列表分类按钮样式，精选和直播长分类支持遥控横向滚动。\n\n保持最低 Android 6、原正式应用标识、ABI 与签名。覆盖安装保留账号、历史、设置等应用数据。",
+  "published_at": "2026-12-28T11:58:57.685774+00:00"
 }
