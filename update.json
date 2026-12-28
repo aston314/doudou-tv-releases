@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "package_name": "rocks.aston.doudoutv",
-  "version_code": 58,
-  "version_name": "0.1.57",
+  "version_code": 59,
+  "version_name": "0.1.58",
   "min_sdk": 23,
-  "size": 23893007,
-  "sha256": "4de8d55fce058a74f4f87a917ff539ecf04360a0902f5b1a81a9ff7f1b2bb487",
-  "download_url": "https://github.com/aston314/doudou-tv-releases/releases/download/v0.1.57/doudou-tv-0.1.57.apk",
-  "release_notes": "本次版本修复部分正常开播的直播间无法打开的问题。\n\n- 兼容央视网新闻等使用官方 `douyinliving.com` CDN 的直播线路，Go 取源、原生播放器与浏览器预览保持一致。\n- 官方直播元数据中的 HTTP 地址按已验证的 CDN 域名升级为 HTTPS；保留房间 ID、编码、格式及域名边界检查，不开放任意地址。\n- 明确区分已结束、仍在直播但暂无可用线路和临时连接失败，避免把取源异常误报为停播。\n\n更新代理及更新机制未调整。保留 Android 6、正式包名、签名和 ABI，覆盖升级保留应用数据。",
-  "published_at": "2026-12-28T13:34:45.368058+00:00"
+  "size": 23896913,
+  "sha256": "ddccd71baa48af5e7fecf28f351b6a35610a47d18ec2300c6200b79e8e53f72a",
+  "download_url": "https://github.com/aston314/doudou-tv-releases/releases/download/v0.1.58/doudou-tv-0.1.58.apk",
+  "release_notes": "本次版本统一优化 TV 列表密度与媒体卡片焦点。\n\n- 关注、精选、直播、搜索和我的列表滚动区域直接延伸至屏幕底部，取消固定底部留白；末行保留随列表滚动的安全空间。\n- 横图卡片在 960、1280 和 1920 宽视口分别为四、五、六列；保持竖图及用户卡片原有规格、左右间距和固定筛选项。\n- 焦点所在整排卡片完整滚入视口，海报获得焦点时约 1.02 倍微放大、单层随海报圆角的白色边框，标题及其他卡片不移动；支持减弱动画。\n- 精选导航采用双星光，直播采用广播波纹图标，保持原有 SVG 风格。\n\n保持 Android 6、正式包名、签名及 ABI；覆盖升级保留数据。更新代理及播放机制不变。",
+  "published_at": "2026-12-28T15:30:49.951629+00:00"
 }
