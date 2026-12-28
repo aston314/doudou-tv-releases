@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "package_name": "rocks.aston.doudoutv",
-  "version_code": 61,
-  "version_name": "0.1.60",
+  "version_code": 62,
+  "version_name": "0.1.61",
   "min_sdk": 23,
-  "size": 23921255,
-  "sha256": "13096f64296a5ffda16eadc6eefa5e9682cb0b29182bf8133e2e47d3aff9164e",
-  "download_url": "https://github.com/aston314/doudou-tv-releases/releases/download/v0.1.60/doudou-tv-0.1.60.apk",
-  "release_notes": "本次版本统一直播状态角标与直播清晰度选择。\n\n- 卡片及播放器采用同一广播 SVG 图标，保持清晰、克制的直播状态提示。\n- 支持直播间官方实际提供的清晰度，支持自动选择及手动切换；不显示未验证的清晰度。\n- 切换失败时恢复原清晰度，保留同一直播间的聊天及弹幕状态。\n\n保留正式包名、签名、ABI、更新策略和用户数据。",
-  "published_at": "2026-12-28T16:03:01.313781+00:00"
+  "size": 23922198,
+  "sha256": "32bf7a4d17c0ef421ec34687b62cfe9bb0271b0aa4b4e19641164dca059eea29",
+  "download_url": "https://github.com/aston314/doudou-tv-releases/releases/download/v0.1.61/doudou-tv-0.1.61.apk",
+  "release_notes": "本次更新优化直播角标及未登录状态的遥控器操作。\n\n- 恢复用户熟悉的直播角标配色，保留统一广播 SVG 图标。\n- 直播分类加载失败或重试提示需要登录时，扫码登录按钮仍可获得焦点。\n- 扫码登录弹窗独立处理遥控器焦点，关闭时恢复原入口或可见内容；避免登录成功后焦点丢失。\n\n保留正式包名、签名、ABI、画质策略及用户数据。",
+  "published_at": "2026-12-28T22:42:19.818092+00:00"
 }
