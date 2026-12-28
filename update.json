@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "package_name": "rocks.aston.doudoutv",
-  "version_code": 57,
-  "version_name": "0.1.56",
+  "version_code": 58,
+  "version_name": "0.1.57",
   "min_sdk": 23,
-  "size": 23890163,
-  "sha256": "dc9147a9583e92f59f75afa7a5872bf593e18e7bef0a844f651f3c3f639b7a90",
-  "download_url": "https://github.com/aston314/doudou-tv-releases/releases/download/v0.1.56/doudou-tv-0.1.56.apk",
-  "release_notes": "本次版本继续优化电视端界面密度、遥控器焦点及更新体验。\n\n- 收紧内容区左右留白和底边，标题与列表对齐，最后一排和底部信息可通过滚动完整显示；上下键按卡片所在行移动。\n- 关注的人及搜索用户采用紧凑四至六列卡片，关注名单去掉重复的已关注状态，搜索保留必要的关注状态。\n- 公开课分级分类固定在顶部，仅视频卡片滚动。返回时先聚焦最深所选分类，再逐级向上，保留每级选中高亮。\n- 精选与直播取消左右分类翻页按钮，遥控器左右移动自动滚动，边缘渐隐提示更多分类。\n- 更新机制统一：启动、恢复前台和每小时检查，每版本仅主动提醒一次，播放不打扰，设置及系统与更新分类有独立提示角标。网络失败保留已确认的新版本状态，旧镜像不会覆盖较新的有效清单。\n- 保留手动更新、下载确认、APK大小、SHA256、实际包名版本和签名核验，不自动安装。\n\n保持最低 Android 6、原正式包名、签名与 ABI，覆盖升级保留应用数据。",
-  "published_at": "2026-12-28T12:51:26.318985+00:00"
+  "size": 23893007,
+  "sha256": "4de8d55fce058a74f4f87a917ff539ecf04360a0902f5b1a81a9ff7f1b2bb487",
+  "download_url": "https://github.com/aston314/doudou-tv-releases/releases/download/v0.1.57/doudou-tv-0.1.57.apk",
+  "release_notes": "本次版本修复部分正常开播的直播间无法打开的问题。\n\n- 兼容央视网新闻等使用官方 `douyinliving.com` CDN 的直播线路，Go 取源、原生播放器与浏览器预览保持一致。\n- 官方直播元数据中的 HTTP 地址按已验证的 CDN 域名升级为 HTTPS；保留房间 ID、编码、格式及域名边界检查，不开放任意地址。\n- 明确区分已结束、仍在直播但暂无可用线路和临时连接失败，避免把取源异常误报为停播。\n\n更新代理及更新机制未调整。保留 Android 6、正式包名、签名和 ABI，覆盖升级保留应用数据。",
+  "published_at": "2026-12-28T13:34:45.368058+00:00"
 }
