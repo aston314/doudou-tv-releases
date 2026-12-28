@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "package_name": "rocks.aston.doudoutv",
-  "version_code": 60,
-  "version_name": "0.1.59",
+  "version_code": 61,
+  "version_name": "0.1.60",
   "min_sdk": 23,
-  "size": 23896688,
-  "sha256": "7d53fec0d72152b3e07dc640a8d85921e5740deacc91a4579188534e54914395",
-  "download_url": "https://github.com/aston314/doudou-tv-releases/releases/download/v0.1.59/doudou-tv-0.1.59.apk",
-  "release_notes": "本次版本修复媒体海报获得焦点后，最左列及最右列的白色焦点边框可能被裁切的问题。\n\n- 将原有左右外留白的一部分移入滚动容器，保留卡片的实际尺寸、左右位置、列数、顶部标题和分类的对齐。\n- 海报仍为 1.02 倍微放大，单层白色圆角环完整显示；保留底部贴边滚动及末行内部安全空间。\n\n保持正式包名、签名、ABI、更新策略与播放逻辑；覆盖升级保留数据。",
-  "published_at": "2026-12-28T15:43:06.942061+00:00"
+  "size": 23921255,
+  "sha256": "13096f64296a5ffda16eadc6eefa5e9682cb0b29182bf8133e2e47d3aff9164e",
+  "download_url": "https://github.com/aston314/doudou-tv-releases/releases/download/v0.1.60/doudou-tv-0.1.60.apk",
+  "release_notes": "本次版本统一直播状态角标与直播清晰度选择。\n\n- 卡片及播放器采用同一广播 SVG 图标，保持清晰、克制的直播状态提示。\n- 支持直播间官方实际提供的清晰度，支持自动选择及手动切换；不显示未验证的清晰度。\n- 切换失败时恢复原清晰度，保留同一直播间的聊天及弹幕状态。\n\n保留正式包名、签名、ABI、更新策略和用户数据。",
+  "published_at": "2026-12-28T16:03:01.313781+00:00"
 }
