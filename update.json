@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "package_name": "rocks.aston.doudoutv",
-  "version_code": 62,
-  "version_name": "0.1.61",
+  "version_code": 63,
+  "version_name": "0.1.62",
   "min_sdk": 23,
-  "size": 23922198,
-  "sha256": "32bf7a4d17c0ef421ec34687b62cfe9bb0271b0aa4b4e19641164dca059eea29",
-  "download_url": "https://github.com/aston314/doudou-tv-releases/releases/download/v0.1.61/doudou-tv-0.1.61.apk",
-  "release_notes": "本次更新优化直播角标及未登录状态的遥控器操作。\n\n- 恢复用户熟悉的直播角标配色，保留统一广播 SVG 图标。\n- 直播分类加载失败或重试提示需要登录时，扫码登录按钮仍可获得焦点。\n- 扫码登录弹窗独立处理遥控器焦点，关闭时恢复原入口或可见内容；避免登录成功后焦点丢失。\n\n保留正式包名、签名、ABI、画质策略及用户数据。",
-  "published_at": "2026-12-28T22:42:19.818092+00:00"
+  "size": 23923794,
+  "sha256": "2d1c6349ca3959cdf4a280362b6ddaef23401b8d86aa406f7224329b63e9f412",
+  "download_url": "https://github.com/aston314/doudou-tv-releases/releases/download/v0.1.62/doudou-tv-0.1.62.apk",
+  "release_notes": "本次更新提升版本检查与下载的可靠性，并统一清晰度选择样式。\n\n- 版本检查和 APK 下载优先尝试当前设置的更新代理，失败后依次尝试其他预设代理，最后使用 GitHub 直连；手动设置为空时仍只使用直连。\n- 保留下载取消、完整性和签名校验，所有候选路径失败后才显示最终错误。\n- 直播与普通播放清晰度选项统一使用主题色表示已选，移除重复勾号；保留遥控器焦点。\n\n保留正式包名、签名、ABI、画质策略及用户数据。",
+  "published_at": "2026-12-29T01:05:33.308057+00:00"
 }
