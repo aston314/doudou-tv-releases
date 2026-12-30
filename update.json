@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "package_name": "rocks.aston.doudoutv",
-  "version_code": 65,
-  "version_name": "0.1.64",
+  "version_code": 66,
+  "version_name": "0.1.65",
   "min_sdk": 23,
-  "size": 23988519,
-  "sha256": "d3f12a7cd2da44479b410287fb1154cd65d762fadf1f103a97957a6c418b7fdf",
-  "download_url": "https://github.com/aston314/doudou-tv-releases/releases/download/v0.1.64/doudou-tv-0.1.64.apk",
-  "release_notes": "本次更新优化内容搜索、播放交互与应用视觉体验。\n\n- 优化综合搜索结果解析与分页；遇到需要验证的搜索请求时提供手动验证入口。\n- Android TV 遥控器菜单键可呼出播放快捷控制。\n- 全新的双瓣向前 Logo，统一启动器、启动页、TV Banner 和应用内标志。\n- 设置新增推荐流跳过直播开关（默认关闭）；支持本机不感兴趣及撤销。\n- 支持展开长作品简介、有真实章节数据的视频可直接跳转。\n- 实际前台播放累计满两秒才记录观看历史，暂停、缓冲和跳转不计时。\n- 更新代理机制与红果同步，保留签名与 SHA256 完整性校验。\n\n保留正式包名、签名、ABI、画质策略及原有用户数据。",
-  "published_at": "2026-12-29T23:47:39.110571+00:00"
+  "size": 23989091,
+  "sha256": "b96ee50be11ece3a3747fb040dc3a4a0b7fa7b9faa51568e3203a03a37df102d",
+  "download_url": "https://github.com/aston314/doudou-tv-releases/releases/download/v0.1.65/doudou-tv-0.1.65.apk",
+  "release_notes": "本次更新修复精选栏目首屏只显示一行、无法继续浏览的问题。\n\n- 首屏自动补足两行内容（上游有更多时），保留各分类的独立分页游标。\n- 遥控器进入末尾两行时提前加载，末行仍可向下继续分页。\n- 规范精选首请求与后续分页的参数，防止重复游标和无界请求。\n\n保留原有正式包名、账号、设置、播放策略及更新机制。",
+  "published_at": "2026-12-30T00:50:39.996784+00:00"
 }
