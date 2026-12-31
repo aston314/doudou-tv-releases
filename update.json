@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "package_name": "rocks.aston.doudoutv",
-  "version_code": 66,
-  "version_name": "0.1.65",
+  "version_code": 67,
+  "version_name": "0.1.66",
   "min_sdk": 23,
-  "size": 23989091,
-  "sha256": "b96ee50be11ece3a3747fb040dc3a4a0b7fa7b9faa51568e3203a03a37df102d",
-  "download_url": "https://github.com/aston314/doudou-tv-releases/releases/download/v0.1.65/doudou-tv-0.1.65.apk",
-  "release_notes": "本次更新修复精选栏目首屏只显示一行、无法继续浏览的问题。\n\n- 首屏自动补足两行内容（上游有更多时），保留各分类的独立分页游标。\n- 遥控器进入末尾两行时提前加载，末行仍可向下继续分页。\n- 规范精选首请求与后续分页的参数，防止重复游标和无界请求。\n\n保留原有正式包名、账号、设置、播放策略及更新机制。",
-  "published_at": "2026-12-30T00:50:39.996784+00:00"
+  "size": 23991083,
+  "sha256": "401cadfc57266cbb345b922ffc02d7b08f715394468132bb5044e6a26f3b8a9a",
+  "download_url": "https://github.com/aston314/doudou-tv-releases/releases/download/v0.1.66/doudou-tv-0.1.66.apk",
+  "release_notes": "本次更新优化播放界面的互动按钮。\n\n- 点赞、收藏等互动操作等待时，Loading 圆环与图标保持居中。\n- 保留原有焦点、互动状态、播放策略、账号及本机数据。",
+  "published_at": "2026-12-31T07:35:44.569386+00:00"
 }
