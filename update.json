@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "package_name": "rocks.aston.doudoutv",
-  "version_code": 67,
-  "version_name": "0.1.66",
+  "version_code": 68,
+  "version_name": "0.1.67",
   "min_sdk": 23,
-  "size": 23991083,
-  "sha256": "401cadfc57266cbb345b922ffc02d7b08f715394468132bb5044e6a26f3b8a9a",
-  "download_url": "https://github.com/aston314/doudou-tv-releases/releases/download/v0.1.66/doudou-tv-0.1.66.apk",
-  "release_notes": "本次更新优化播放界面的互动按钮。\n\n- 点赞、收藏等互动操作等待时，Loading 圆环与图标保持居中。\n- 保留原有焦点、互动状态、播放策略、账号及本机数据。",
-  "published_at": "2026-12-31T07:35:44.569386+00:00"
+  "size": 23991101,
+  "sha256": "e0d3e9df3a3c648e52cc7986b8d3a7ce4464961414aff4ccb009927e163ad747",
+  "download_url": "https://github.com/aston314/doudou-tv-releases/releases/download/v0.1.67/doudou-tv-0.1.67.apk",
+  "release_notes": "本次更新优化电视端导航与播放菜单。\n\n- 左侧侧边栏仅显示图标时更紧凑，保留图标大小和遥控焦点；展开文字模式不变。\n- 播放时按菜单键，可在右侧菜单直接打开章节及合集；仅在当前作品提供对应数据时显示。\n- 保留原有选集、跳转、播放状态与本机数据。",
+  "published_at": "2026-12-31T08:58:12.672485+00:00"
 }
